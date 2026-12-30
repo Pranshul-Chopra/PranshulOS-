@@ -11,8 +11,70 @@ export interface ReleaseItem {
 
 export const RELEASES: ReleaseItem[] = [
   {
-    version: "v3.0.1",
+    version: "v3.2.1",
     badge: "CURRENT STABLE",
+    title: "UI Polish Pass & Windows-Only CI/CD Release",
+    tagline: "Native @starting-style modal transitions, oklab skeleton loaders, React SPA UI refinements, and streamlined Windows release builds.",
+    date: "Dec 2026",
+    decisionRationale:
+      "Following the 5-phase migration to a unified React 19 + TypeScript + Vite SPA, v3.2.1 focuses on tactile responsiveness across dialogs, view switches, and loading states while focusing GitHub Actions CI/CD on verified Windows desktop artifacts.",
+    changes: [
+      "Dedicated UI polish layer (polish.css) with smooth View Transitions and surface elevation refinements",
+      "Native @starting-style top-layer enter/exit transitions for modals and approval dialogs",
+      "Perceptual oklab skeleton shimmer loading placeholders eliminating layout shift during hydration",
+      "Streamlined Windows-only GitHub Actions CI/CD pipeline outputting Setup .exe, portable .exe, latest.yml, and SHA256SUMS",
+      "348 / 348 automated test cases and packaged Electron smoke verification passing",
+    ],
+    status: "current",
+  },
+  {
+    version: "v3.2.0",
+    badge: "SHIPPED",
+    title: "Unified React 19 + TypeScript SPA & Hardened CSP",
+    tagline: "5-phase architecture migration to React 19 + TypeScript + Vite bundled cleanly under a strict Content Security Policy.",
+    date: "Dec 2026",
+    decisionRationale:
+      "To eliminate imperative DOM drift while keeping every carefully tuned index, hotkey, and layout invariant intact, PranshulOS executed a single 5-phase migration onto React 19, TypeScript, and Vite—eliminating runtime 'unsafe-eval' and legacy inline scripts.",
+    changes: [
+      "5-phase SPA migration spanning Briefing/Onboarding, Dashboard, Sticky Notes, Themes, Chibi AI, Docs, Journals, Routines, Tickets, and Blueprints",
+      "Strict Content Security Policy removing 'unsafe-eval' from Electron renderer execution",
+      "Exact layout index parity and zero-flicker workstation navigation across all core modules",
+      "Automated Electron + Vite bundle smoke checks integrated into CI/CD",
+    ],
+    status: "shipped",
+  },
+  {
+    version: "v3.1.1",
+    badge: "SHIPPED",
+    title: "AI Memory Persistence & Inspector Visibility",
+    tagline: "Durable AI memories decoupled from chat deletion with instant inspection inside Settings.",
+    date: "Nov 2026",
+    decisionRationale:
+      "Long-term context gathered by Chibi must outlive individual chat cleanups and remain transparent to the user. v3.1.1 fixed persistence scoping and inspector retrieval so stored memories remain visible and manageable after deleting conversations.",
+    changes: [
+      "Preserved persisted ai_memories independently of conversation thread deletion",
+      "Resolved inspector surfacing queries so all saved context renders inside Settings",
+    ],
+    status: "shipped",
+  },
+  {
+    version: "v3.1.0",
+    badge: "SHIPPED",
+    title: "Chibi Approval Enforcement & AI Memory Inspector",
+    tagline: "Hardened actionable approval cards for database writes and a dedicated AI Memory audit view in Settings.",
+    date: "Nov 2026",
+    decisionRationale:
+      "AI suggestions must never masquerade as silent or pre-applied mutations. v3.1.0 enforced genuine actionable approval cards across Chibi's planning pipeline and added a dedicated AI Memory inspection screen so users can view, manage, and audit stored context.",
+    changes: [
+      "Hardened Plan Mode approval workflow preventing false auto-approved card states",
+      "Added dedicated AI Memory inspection screen inside Settings for full context auditing",
+      "Fixed applied card checkability and recent conversation restoration on app reopen",
+    ],
+    status: "shipped",
+  },
+  {
+    version: "v3.0.1",
+    badge: "SHIPPED",
     title: "Sovereign Security Hardening & Data Integrity",
     tagline: "In-process ephemeral TLS with SHA-256 fingerprint pinning, monotonic sequence delta sync, soft-delete tombstones, and Crockford Base32 pairing.",
     date: "Oct 2026",
@@ -30,7 +92,7 @@ export const RELEASES: ReleaseItem[] = [
       "Release verification: cryptographic SHA-256 checksums in /api/mobile/version, password-authenticated AES-256-GCM import in mobile, and localhost CORS reflection",
       "314 / 314 automated test cases verified passing with zero regressions",
     ],
-    status: "current",
+    status: "shipped",
   },
   {
     version: "v3.0.0",
@@ -133,7 +195,7 @@ export const RELEASES: ReleaseItem[] = [
     status: "shipped",
   },
   {
-    version: "v3.1.0",
+    version: "v3.3+",
     badge: "FUTURE HORIZON",
     title: "Autonomous Adaptive Operating Environment",
     tagline: "Personal context embeddings, proactive Chibi, and local semantic memory.",

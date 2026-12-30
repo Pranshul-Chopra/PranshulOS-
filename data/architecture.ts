@@ -12,15 +12,15 @@ export const ARCHITECTURE_LAYERS: ArchitectureNode[] = [
   {
     id: "shell",
     name: "Desktop Shell",
-    role: "User Interface & System Windowing",
-    tech: "Electron · Chromium · Modern Web Standards",
+    role: "Unified SPA & System Windowing",
+    tech: "Electron · React 19 · TypeScript · Vite",
     description:
-      "Provides native desktop privileges: seamless system tray docking, global hotkeys (Ctrl+J for instant AI execution), zero-flicker window management, and hardware-accelerated 60fps canvas rendering.",
+      "A compiled React 19 + TypeScript + Vite SPA bundled directly inside Electron under a strict CSP (no 'unsafe-eval'). Delivers @starting-style top-layer dialog transitions, oklab skeleton loaders, global hotkeys (Ctrl+J), and 60fps canvas rendering.",
     details: [
-      "Hardware-accelerated rendering for infinite Blueprints canvas",
-      "Native Windows global hotkey hooks",
-      "Frameless, customized dark chrome titlebar",
-      "Offline local asset caching",
+      "Unified 5-phase React 19 + TypeScript + Vite SPA with strict CSP (zero 'unsafe-eval')",
+      "Smooth View Transitions, @starting-style dialog choreography, and oklab skeleton states",
+      "Hardware-accelerated rendering for infinite Blueprints canvas & global Ctrl+J launcher",
+      "Frameless dark workstation chrome with system tray docking and local asset caching",
     ],
     icon: "Monitor",
   },

@@ -19,6 +19,8 @@ import {
 
 export function TechMarquee() {
   const itemsRow1 = [
+    { name: "React 19 + TS", desc: "Compiled Vite SPA", icon: Layers },
+    { name: "Strict CSP", desc: "Zero unsafe-eval", icon: ShieldCheck },
     { name: "Embedded SQLite", desc: "ACID Local Storage", icon: Database },
     { name: "In-Process TLS", desc: "Pure Python RSA-2048", icon: Lock },
     { name: "SHA-256 Pinning", desc: "No Cleartext HTTP", icon: ShieldCheck },
@@ -28,11 +30,13 @@ export function TechMarquee() {
     { name: "Ollama Offline LLM", desc: "100% On-Device AI", icon: Zap },
     { name: "Google Gemini API", desc: "Hybrid Reasoning", icon: Sparkles },
     { name: "Node-Graph Runner", desc: "SVG Bezier Canvas", icon: Workflow },
-    { name: "Zero Telemetry", desc: "No Remote Logs", icon: Lock },
     { name: "Markdown Studio", desc: "GFM Live Preview", icon: FileCode },
   ];
 
   const itemsRow2 = [
+    { name: "AI Memory Vault", desc: "Auditable Context", icon: Cpu },
+    { name: "Approval Cards", desc: "Enforced DB Gate", icon: CheckCircle2 },
+    { name: "UI Polish", desc: "@starting-style + oklab", icon: Sparkles },
     { name: "Soft Tombstones", desc: "Zombie Resurrection Defense", icon: CheckCircle2 },
     { name: "PAIR-XXXX-XXXX", desc: "Crockford Base32 Entropy", icon: Terminal },
     { name: "Clock Skew Ceiling", desc: "Server-Authoritative 60s", icon: ShieldCheck },
@@ -41,9 +45,6 @@ export function TechMarquee() {
     { name: "Theme Studio", desc: "Google Fonts API", icon: Palette },
     { name: "Global Hotkey", desc: "Ctrl + J Instant Launcher", icon: Terminal },
     { name: "Stack Preservation", desc: "Rollover Logic", icon: Layers },
-    { name: "1-Click DB Apply", desc: "Zero Copy-Paste", icon: CheckCircle2 },
-    { name: "Windows 10/11", desc: "Native Background Tray", icon: Monitor },
-    { name: "Offline-First", desc: "Zero Auth / Cloud", icon: Lock },
     { name: "Daily Briefing", desc: "First-Boot Digest", icon: Sparkles },
   ];
 

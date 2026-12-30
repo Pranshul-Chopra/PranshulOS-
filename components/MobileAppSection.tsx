@@ -126,7 +126,7 @@ export function MobileAppSection() {
       <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-18">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-xs font-mono text-emerald-400 mb-4">
           <Smartphone className="w-3.5 h-3.5" />
-          <span>NEW IN {SITE_CONFIG.version} · SOVEREIGN MOBILE COMPANION</span>
+          <span>COMPANION {SITE_CONFIG.mobileVersion} · SOVEREIGN MOBILE COMPANION</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Your workstation in your pocket.{" "}

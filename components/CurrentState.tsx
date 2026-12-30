@@ -5,23 +5,23 @@ import { SITE_CONFIG } from "@/config/site";
 
 export function CurrentState() {
   const currentFeatures = [
+    "Unified React 19 + TypeScript + Vite SPA under a strict CSP (no 'unsafe-eval')",
+    "@starting-style top-layer modal transitions, View Transitions, and oklab skeleton states",
+    "Hardened Chibi Plan Mode with enforced actionable approval cards & 1-Click SQLite apply",
+    "Dedicated AI Memory Inspector in Settings surviving conversation cleanup",
     "In-process RSA-2048 TLS with SHA-256 certificate fingerprint pinning (Port 5001)",
     "Strictly monotonic sequence cursor pagination (change_id > cursor) for delta sync",
     "Durable soft-delete tombstones (conflict_tombstone_wins) preventing zombie resurrection",
     "Server-authoritative clock skew protection (60,000ms ceiling) against far-future lockouts",
     "Crockford Base32 PAIR-XXXX-XXXX pairing with sliding-window rate limiter (HTTP 429)",
     "Shell will-navigate regex validation & HTML pre-escaping in AI markdown",
-    "Password-authenticated AES-256-GCM archive import & SHA-256 release checksums",
-    "Sovereign Mobile Companion (Android KMP + Compose Multiplatform)",
-    "Android Glance interactive home-screen widgets (Agenda, Routines, Notes)",
+    "Sovereign Mobile Companion v3.0.1 (Android KMP + Glance home-screen widgets)",
     "Non-destructive document conflict branching engine (Title (Conflict from Mobile).md)",
     "Time-blocked Agenda with automatic stack-preserving rollover",
-    "Chibi AI Plan Mode with 1-Click direct SQLite apply",
     "Dual Ollama (offline) + Gemini + Heuristic Live Web Search grounding",
     "Blueprints infinite node-graph workflow canvas with step runner",
     "Markdown Studio with Write, Split, and Live Preview viewports",
-    "7-Day Monday–Sunday routine planner with daily habit anchors",
-    "Personal Kanban tickets board with P0 / P1 / P2 priorities",
+    "7-Day Monday–Sunday routine planner & Kanban tickets board (P0 / P1 / P2)",
     "Multi-journal private logs with situational tagging",
     "Theme Studio with Google Fonts API live loader and token editor",
   ];
@@ -60,7 +60,7 @@ export function CurrentState() {
             PranshulOS {SITE_CONFIG.version} Sovereign Ecosystem
           </h3>
           <p className="text-zinc-400 text-sm leading-relaxed mb-6 font-normal">
-            Shipped, fully functional, and verified across 314 automated test cases. Hardened with in-process RSA-2048 TLS, SHA-256 fingerprint pinning, monotonic sequence cursors, durable soft-delete tombstones, and Crockford Base32 pairing.
+            Shipped, fully functional, and verified across 348 automated test cases. Powered by a compiled React 19 + TypeScript SPA with strict CSP, Chibi AI Memory auditing, in-process RSA-2048 TLS, SHA-256 pinning, and durable soft-delete tombstones.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">

@@ -8,14 +8,14 @@
 
 export const SITE_CONFIG = {
   // Current Release Info
-  version: "v3.0.1",
-  versionLabel: "v3.0.1 Security Hardening & Integrity",
-  releaseDate: "October 2026",
+  version: "v3.2.1",
+  versionLabel: "v3.2.1 Unified React SPA & UI Polish",
+  releaseDate: "December 2026",
   platform: "Windows 10 / 11 64-bit",
 
   // Desktop Setup Executable Download URL
   downloadUrl:
-    "https://github.com/Pranshul-Chopra/PranshulOS-/releases/download/v3.0.1/PranshulOS-Setup-3.0.1.exe",
+    "https://github.com/Pranshul-Chopra/PranshulOS-/releases/download/v3.2.1/PranshulOS-Setup-3.2.1.exe",
 
   // Mobile Companion App Download URLs
   mobileVersion: "v3.0.1",
