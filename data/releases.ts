@@ -11,8 +11,26 @@ export interface ReleaseItem {
 
 export const RELEASES: ReleaseItem[] = [
   {
-    version: "v3.2.1",
+    version: "v3.2.2",
     badge: "CURRENT STABLE",
+    title: "Pure SPA Startup, State-Cached Views & Studio Polish",
+    tagline: "Zero-flicker React boot orchestrator, instant state-cached module switching, Dashboard-parity Routine time slots, and calm Chibi Studio typography.",
+    date: "Dec 2026",
+    decisionRationale:
+      "Legacy HTML startup scripts and root-level View Transitions caused the boot splash to briefly break open and re-land while tearing down module state on every navigation. v3.2.2 moves startup, sidebar chrome, toasts, and dialogs completely into React, caches visited modules in memory with content-visibility: hidden and silent revalidation, aligns Routine/Weekly time pickers with Dashboard, and lowers cognitive load in Chibi AI Studio.",
+    changes: [
+      "Pure React SPA startup workflow (AppShell, SplashScreen, UpdaterToast, ReminderToast, AppModalHost) eliminating top-layer splash break/re-land flicker",
+      "Reduced templates/shell.html from 7,836 lines of legacy chrome down to a 73-line Zero-FOUC SPA bootstrapper",
+      "Instant state-cached module switching via content-visibility: hidden + inert with silent background revalidation",
+      "Dashboard-parity TIME SLOT [HH:MM] – [HH:MM] × controls across Daily Routine and Weekly Planner",
+      "Chibi AI Studio reading ergonomics (14.5px / 1.68 prose measure, weight 500 emphasis, structured lists, and inline code pills)",
+      "348 / 348 automated tests plus Electron startup-splash & module-switching smoke checks passing",
+    ],
+    status: "current",
+  },
+  {
+    version: "v3.2.1",
+    badge: "SHIPPED",
     title: "UI Polish Pass & Windows-Only CI/CD Release",
     tagline: "Native @starting-style modal transitions, oklab skeleton loaders, React SPA UI refinements, and streamlined Windows release builds.",
     date: "Dec 2026",
@@ -25,7 +43,7 @@ export const RELEASES: ReleaseItem[] = [
       "Streamlined Windows-only GitHub Actions CI/CD pipeline outputting Setup .exe, portable .exe, latest.yml, and SHA256SUMS",
       "348 / 348 automated test cases and packaged Electron smoke verification passing",
     ],
-    status: "current",
+    status: "shipped",
   },
   {
     version: "v3.2.0",
